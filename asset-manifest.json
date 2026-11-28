@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Beacon-Console/static/css/main.9f8917cb.css",
-    "main.js": "/Beacon-Console/static/js/main.7a944856.js",
+    "main.css": "/Beacon-Console/static/css/main.ba1ceb5c.css",
+    "main.js": "/Beacon-Console/static/js/main.e9ad228a.js",
     "index.html": "/Beacon-Console/index.html",
-    "main.9f8917cb.css.map": "/Beacon-Console/static/css/main.9f8917cb.css.map",
-    "main.7a944856.js.map": "/Beacon-Console/static/js/main.7a944856.js.map"
+    "main.ba1ceb5c.css.map": "/Beacon-Console/static/css/main.ba1ceb5c.css.map",
+    "main.e9ad228a.js.map": "/Beacon-Console/static/js/main.e9ad228a.js.map"
   },
   "entrypoints": [
-    "static/css/main.9f8917cb.css",
-    "static/js/main.7a944856.js"
+    "static/css/main.ba1ceb5c.css",
+    "static/js/main.e9ad228a.js"
   ]
 }
